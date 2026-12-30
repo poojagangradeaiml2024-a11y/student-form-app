@@ -1,0 +1,27 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: "Segoe UI", system-ui, sans-serif; background: #eef1f6; color: #1f2937; }
+header { background: #14284b; color: white; text-align: center; padding: 28px 16px; border-bottom: 4px solid #c9a227; }
+main { max-width: 860px; margin: 24px auto; padding: 0 16px; display: grid; gap: 24px; }
+.card { background: white; border-radius: 8px; padding: 28px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); min-width: 0; }
+.note { background: #fff8e1; border-left: 4px solid #c9a227; padding: 14px 18px; margin-bottom: 22px; font-size: 14px; }
+.note ul { margin: 6px 0 0 18px; }
+fieldset { border: 0; margin-bottom: 26px; }
+legend { width: 100%; font-weight: 700; color: #14284b; border-bottom: 2px solid #e5e7eb; padding-bottom: 8px; margin-bottom: 16px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+label { display: grid; gap: 6px; font-size: 13px; font-weight: 600; }
+label b { color: #dc2626; }
+.wide { grid-column: 1 / -1; }
+input, select { width: 100%; padding: 10px 12px; font: inherit; background: white; color: inherit; border: 1px solid #cbd5e1; border-radius: 6px; }
+input:focus, select:focus { outline: 2px solid #14284b; }
+.buttons { display: flex; justify-content: flex-end; gap: 12px; }
+button { padding: 11px 26px; font-weight: 600; cursor: pointer; border: 1px solid #14284b; border-radius: 6px; background: #14284b; color: white; }
+button.secondary { background: white; color: #14284b; }
+.success, .error { margin-top: 14px; padding: 10px; border-radius: 6px; }
+.success { background: #dcfce7; color: #166534; }
+.error { background: #fee2e2; color: #991b1b; }
+h2 { font-size: 18px; margin-bottom: 14px; color: #14284b; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid #e5e7eb; white-space: nowrap; }
+th { background: #f3f4f6; }
+@media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
